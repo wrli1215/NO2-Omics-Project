@@ -1,6 +1,6 @@
 # NO2 EWAS + PWAS
 
-Code for the primary analyses and main-figure visualisations in the Nature Communications submission on long-term and short-term nitrogen dioxide exposure, blood DNA methylation, and plasma proteins.
+Code for the primary analyses and main-figure visualisations on long-term and short-term nitrogen dioxide exposure, blood DNA methylation, and plasma proteins.
 
 ## What this repository contains
 
