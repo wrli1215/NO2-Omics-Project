@@ -1,0 +1,7 @@
+omics,window,window_label,window_color,significant_hits,co_membership_hits,not_in_co_membership_hits,co_membership_percent,not_in_co_membership_percent,window_rank
+EWAS,short,Short-term,#B55D60,114,51,63,44.7368421052632,55.2631578947369,1
+EWAS,mid,Mid-term,#5875A4,1372,751,621,54.7376093294461,45.2623906705539,2
+EWAS,long,Long-term,#59A14F,62,27,35,43.5483870967742,56.4516129032258,3
+PWAS,short,Short-term,#B55D60,582,501,81,86.0824742268041,13.9175257731959,1
+PWAS,mid,Mid-term,#5875A4,754,684,70,90.7161803713528,9.28381962864721,2
+PWAS,long,Long-term,#59A14F,455,366,89,80.4395604395604,19.5604395604396,3

@@ -1,0 +1,9 @@
+# Install in R / Bioconductor. Versions must be frozen from the final release environment.
+R >= 4.3.1
+limma >= 3.56.2
+msigdbr == 26.1.0
+data.table
+dplyr
+ggplot2
+patchwork
+

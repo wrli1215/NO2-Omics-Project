@@ -1,0 +1,13 @@
+id,type,system
+Asthma,disease,Respiratory
+COPD,disease,Respiratory
+Heart disease,disease,Cardiovascular
+Stroke,disease,Cardiovascular
+GENE1,gene,Molecular
+GENE2,gene,Molecular
+GENE3,gene,Molecular
+GENE4,gene,Molecular
+GENE5,gene,Molecular
+GENE6,gene,Molecular
+GENE7,gene,Molecular
+GENE8,gene,Molecular

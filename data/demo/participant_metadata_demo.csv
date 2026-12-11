@@ -1,0 +1,13 @@
+participant_id,no2_short,age,sex
+demo_01,-1.2,44,Female
+demo_02,-1.0,47,Male
+demo_03,-0.8,49,Female
+demo_04,-0.5,51,Male
+demo_05,-0.3,53,Female
+demo_06,-0.1,55,Male
+demo_07,0.1,56,Female
+demo_08,0.3,58,Male
+demo_09,0.5,60,Female
+demo_10,0.8,62,Male
+demo_11,1.0,64,Female
+demo_12,1.2,66,Male

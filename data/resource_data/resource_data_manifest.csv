@@ -1,0 +1,28 @@
+figure,panels,resource_file,source_relative_path,direct_plotting_role,release_route
+Figure1,all,NO_NUMERICAL_TABLE,v2/Figure1/code/01_plot_figure1.R,Static study-design schematic with code-defined labels,Code repository only
+Figure2,A-C,Figure2_short_manhattan_demo.csv,v2/manuscript-NC/Figure2-NC/data/no2_0m.txt,100-row demonstration subset of short-term CpG Manhattan coordinates and p values,Code repository demo; full data on request
+Figure2,A-C,Figure2_mid_manhattan_demo.csv,v2/manuscript-NC/Figure2-NC/data/no2_0y.txt,100-row demonstration subset of intermediate-term CpG Manhattan coordinates and p values,Code repository demo; full data on request
+Figure2,A-C,Figure2_long_manhattan_demo.csv,v2/manuscript-NC/Figure2-NC/data/no2_10ymean.txt,100-row demonstration subset of long-term CpG Manhattan coordinates and p values,Code repository demo; full data on request
+Figure2,D-E,SAPALDIA_validation_summary.csv,v2/manuscript-NC/Figure2-NC/data/SAPALDIA_validation_summary.csv,Complete eight-row replication direction summary,Code repository
+Figure2,E,SAPALDIA_validation_detail_demo.csv,v2/manuscript-NC/Figure2-NC/data/SAPALDIA_validation_detail.csv,100-row demonstration subset of replication effect comparison points,Code repository demo; full data on request
+Figure2,F-G,all_combp_results_demo.csv,v2/manuscript-NC/Figure2-NC/data/all_combp_results.csv,100-row demonstration subset for DMR overlap and window-membership display,Code repository demo; full data on request
+Figure3,A-C,Figure3_short_pwas_volcano_demo.csv,v2/Figure3/data_used/no2_0m_Basic+PM2.5.csv,100-row demonstration subset of short-term PWAS volcano points,Code repository demo; full data on request
+Figure3,A-C,Figure3_mid_pwas_volcano_demo.csv,v2/Figure3/data_used/no2_0y_Basic+PM2.5.csv,100-row demonstration subset of intermediate-term PWAS volcano points,Code repository demo; full data on request
+Figure3,A-C,Figure3_long_pwas_volcano_demo.csv,v2/Figure3/data_used/no2_10ymean_Basic+PM2.5.csv,100-row demonstration subset of long-term PWAS volcano points,Code repository demo; full data on request
+Figure3,D,Figure3_UKB_validation_detail_demo.csv,v2/Figure3/data_used/Figure3_UKB_BasicCovar_validation_detail.csv,100-row demonstration subset of UKB replication scatter and support data,Code repository demo; full data on request
+Figure3,E,Figure3_GenerationScotland_validation_detail_demo.csv,v2/Figure3/data_used/Figure3_GenerationScotland_validation_detail.csv,100-row demonstration subset of Generation Scotland replication scatter and support data,Code repository demo; full data on request
+Figure3,F,Figure3_CARDIA_validation_detail_demo.csv,v2/Figure3/data_used/Figure3_CARDIA_validation_detail.csv,100-row demonstration subset of CARDIA replication scatter and support data,Code repository demo; full data on request
+Figure4,A/C/E-H,Figure4_PERSISTENT_CONCORDANT_SIGNALS.csv,v2/Figure4/data_used/Figure4_PERSISTENT_CONCORDANT_SIGNALS.csv,Main temporal trajectories and density panels,Code repository
+Figure4,B,Figure4_top20_EWAS_PERSISTENT_CONCORDANT.csv,v2/Figure4/data_used/Figure4_top20_EWAS_PERSISTENT_CONCORDANT.csv,EWAS forest panel,Code repository
+Figure4,D,Figure4_top20_PWAS_PERSISTENT_CONCORDANT.csv,v2/Figure4/data_used/Figure4_top20_PWAS_PERSISTENT_CONCORDANT.csv,PWAS forest panel,Code repository
+Figure5,A-B,Figure5AB_selected_terms_source.csv,v2/manuscript-NC/Figure5-NC/data/Figure5AB_selected_terms_source.csv,Frozen selected term values and display ordering,Code repository
+Figure5,C,Figure5C_selected_terms_source.csv,v2/manuscript-NC/Figure5-NC/data/Figure5C_selected_terms_source.csv,Frozen common and omics-specific term values and categories,Code repository
+Figure6,A,same_gene_overlap_pairs_42_instances_temporal_significance.csv,v2/Figure6/data_used/same_gene_overlap_pairs_42_instances_temporal_significance.csv,Same-gene temporal-significance instances,Code repository
+Figure6,B,same_gene_overlap_pairs_38_unique_temporal_matrix_long.csv,v2/Figure6/data_used/same_gene_overlap_pairs_38_unique_temporal_matrix_long.csv,Unique same-gene temporal matrix,Code repository
+Figure6,C,crossomics_functional_comembership_term_summary.csv,v2/Figure6/data_used/crossomics_functional_comembership_term_summary.csv,Functional co-membership term summary,Code repository
+Figure6,D,functional_comembership_hit_coverage_by_omics_window.csv,v2/Figure6/data_used/functional_comembership_hit_coverage_by_omics_window.csv,Omics/window hit coverage,Code repository
+Figure6,E,functional_comembership_union_primary_plot_data.csv,v2/Figure6/data_used/functional_comembership_union_primary_plot_data.csv,Final union-primary functional co-membership panel,Code repository
+Figure7,E,10_network_nodes_by_system.csv,v2/manuscript-NC/Figure7-NC/disease_specific_network_v2/results/10_network_nodes_by_system.csv,System STRING nodes and fixed display coordinates,Code repository
+Figure7,E,11_network_edges_by_system.csv,v2/manuscript-NC/Figure7-NC/disease_specific_network_v2/results/11_network_edges_by_system.csv,System STRING edges,Code repository
+Figure7,E,22_STRING_panel_module_genes.csv,v2/manuscript-NC/Figure7-NC/disease_specific_network_v2/results/22_STRING_panel_module_genes.csv,Module-to-gene assignments,Code repository
+Figure7,E,25_STRING_panel_module_summary_curated.csv,v2/manuscript-NC/Figure7-NC/disease_specific_network_v2/results/25_STRING_panel_module_summary_curated.csv,Curated module labels and functional annotations,Code repository
