@@ -15,8 +15,3 @@ The original study used protected participant-level data. Those data are **not**
 3. Inspect example outputs in `results/demo/`.
 
 For the analysis order, source-code provenance, data policy, and pre-release checks, see `docs/workflow.md`, `docs/figure_code_map.md`, and `docs/release_checklist.md`.
-
-## Data access and release notes
-
-Before public release, replace the placeholders for the manuscript DOI, data-access procedure, authors, and licence.  The exact tagged release should be archived in Zenodo and cited in the manuscript's Code availability statement.
-
