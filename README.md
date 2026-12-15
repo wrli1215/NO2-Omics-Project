@@ -16,11 +16,9 @@ The final analysis definitions are:
 - **Functional analysis:** GO, KEGG and Reactome gene sets; upper-tail hypergeometric tests with Benjamini-Hochberg correction. A same-window shared term has nominal P < 0.05 in EWAS and PWAS in at least one common exposure window.
 - **Disease-system networks:** STRING v12.0, *Homo sapiens*, combined score >= 0.700, no added interactors. System-unique genes are assigned to one included disease system only.
 
-## Demo data and data access
+## Data availability
 
-demo/ provides small, reproducibly sampled extracts of genuine input and intermediate tables. They show the expected orientation, column names, identifiers and value types; sample identifiers are irreversibly replaced with demo_###. The demos are **not** sufficient to reproduce study results or to run the association models end-to-end.
-
-The repository does not contain controlled participant-level data or complete analytical resources. Use the examples to prepare approved study data with the schemas described in [data/README.md](data/README.md). Access to full data is governed by the study's data-access and ethics procedures.
+Participant-level molecular measurements, exposure estimates, covariates and restricted analytical inputs are not distributed through this repository. DNA methylation and plasma proteomic resources are described in the manuscript Data Availability statement, including OMIX004363 and NODE accession OER475675. Access is subject to ethical, regulatory and data-access requirements. 
 
 ## Software
 
