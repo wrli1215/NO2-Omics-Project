@@ -1,0 +1,21 @@
+disease,disease_category,gene,CpG
+B Acute Lymphoblastic Leukemia with t(12;21)(p13.2;q22.1); ETV6-RUNX1,Cancer,PLEKHA8,cg13411879
+breast cancer prognosis,Cancer,NOL10,cg10551856
+rheumatoid arthritis (RA),Immune/inflammatory,ALDH1L1,cg01684233
+Organ system cancer,Cancer,ERG,cg04163967
+dilated cardiomyopathy (DCM),Cardiovascular,POLR1D,cg05681148
+Glucose metabolism disease,Metabolic,PPARG,cg02430720
+dilated cardiomyopathy (DCM),Cardiovascular,SNX13,cg03312572
+complex neurodevelopmental disorder,Neurological,EXOC2,cg02375313
+asthma,Respiratory,PYGM,cg09138437
+"Neurodegeneration, infantile-onset, biotin-responsive",Neurological,SLC5A6,cg05730215
+Lung disease,Respiratory,PTEN,cg22461637
+PTEN hamartoma tumor syndrome,Cancer,SEC23B,cg23401541
+aging,Aging,LOC100133612,cg23632752
+gestational diabetes mellitus,Metabolic,C20ORF43,cg03144560
+Glucose metabolism disease,Metabolic,PPP1R15B,cg00093900
+CUX1-related neurodevelopmental disorder,Neurological,CUX1,cg06995190
+congenital heart disease,Cardiovascular,PRKAB2,cg08008854
+gestational diabetes mellitus,Metabolic,PKNOX2,cg08941173
+Colorectal cancer,Cancer,BUB1,cg26628795
+Neuropathy,Neurological,DNAJC3,cg08599294
