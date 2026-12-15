@@ -1,0 +1,6 @@
+# Python packages used by included plotting/classification scripts
+pandas
+numpy
+matplotlib
+networkx
+Pillow

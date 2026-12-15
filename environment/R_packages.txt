@@ -1,0 +1,18 @@
+# Original analysis packages; exact historical versions were not recoverable from every source script.
+# Do not interpret these entries as a locked or fully tested environment.
+data.table
+dplyr
+tidyr
+ggplot2
+ggrepel
+patchwork
+cowplot
+limma
+msigdbr
+minfi
+IlluminaHumanMethylationEPICanno.ilm10b4.hg19
+IlluminaHumanMethylation450kanno.ilmn12.hg19
+igraph
+ggraph
+boot
+svglite
