@@ -29,7 +29,7 @@ Exact package versions used for individual completed analyses are recorded in co
 ## Running the analysis code
 
 1. Clone the repository and set its location as NO2_OMICS_ROOT.
-2. Prepare an approved controlled-data directory using the input contract in [data/README.md](data/README.md).
+2. Prepare an approved controlled-data directory.
 3. Set the module-specific environment variables, for example:
 
 ~~~powershell
@@ -51,13 +51,6 @@ The principal scripts fail early when mandatory inputs are absent, including the
 | Functional co-membership | 05_functional_comembership.R | Observed-versus-expected cross-omics pathway co-membership bootstrap analysis. |
 | Disease linkage | 06_pathway_disease_mapping.R | Aggregation of approved molecular disease annotations with pathway membership. |
 | Figures | code/figures/ | Rendering of selected manuscript figures from approved derived inputs. |
-
-## Reproducibility notes
-
-- The manuscript-to-code alignment review is documented in [docs/METHODS_CODE_CONSISTENCY_AUDIT_20261214.md](docs/METHODS_CODE_CONSISTENCY_AUDIT_20261214.md).
-- The final repository review is documented in [docs/CODE_REVIEW_20261215.md](docs/CODE_REVIEW_20261215.md).
-- Long-term NO2 is consistently named no2_10y.
-- This repository implements the final manuscript specifications and is not intended to reproduce exploratory or superseded analyses.
 
 ## Citation
 
