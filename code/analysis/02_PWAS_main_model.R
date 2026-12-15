@@ -35,6 +35,7 @@ read_zero_is_missing <- function() {
   identical(value, "1")
 }
 
+##main model
 project_dir <- normalizePath(Sys.getenv("NO2_OMICS_ROOT", getwd()), winslash = "/", mustWork = FALSE)
 script_dir <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)[1]), winslash = "/", mustWork = FALSE))
 source(file.path(script_dir, "..", "utils", "preprocess_protein.R"))
