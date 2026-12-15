@@ -9,6 +9,32 @@ suppressPackageStartupMessages({
   library(tibble)
 })
 
+# Preprocess FOT-normalized protein abundance for PWAS and temporal standardization.
+preprocess_protein <- function(protein_mat, zero_is_missing = TRUE) {
+  protein_mat <- as.matrix(protein_mat)
+  storage.mode(protein_mat) <- "numeric"
+  protein_mat[!is.finite(protein_mat)] <- NA_real_
+  if (any(protein_mat < 0, na.rm = TRUE)) stop("FOT abundance must be non-negative.")
+  if (isTRUE(zero_is_missing)) protein_mat[protein_mat == 0] <- NA_real_
+
+  keep <- rowMeans(is.na(protein_mat)) <= 0.90
+  protein_mat <- protein_mat[keep, , drop = FALSE]
+  if (!nrow(protein_mat)) stop("No proteins remain after missingness filtering.")
+
+  for (i in seq_len(nrow(protein_mat))) {
+    observed <- protein_mat[i, is.finite(protein_mat[i, ])]
+    if (!length(observed)) stop("A retained protein has no valid observed abundance.")
+    protein_mat[i, is.na(protein_mat[i, ])] <- min(observed)
+  }
+  log2(protein_mat + 1)
+}
+
+read_zero_is_missing <- function() {
+  value <- Sys.getenv("NO2_OMICS_PROTEIN_ZERO_IS_MISSING", "1")
+  if (!value %in% c("0", "1")) stop("NO2_OMICS_PROTEIN_ZERO_IS_MISSING must be 0 or 1.")
+  identical(value, "1")
+}
+
 project_dir <- normalizePath(Sys.getenv("NO2_OMICS_ROOT", getwd()), winslash = "/", mustWork = FALSE)
 script_dir <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)[1]), winslash = "/", mustWork = FALSE))
 source(file.path(script_dir, "..", "utils", "preprocess_protein.R"))
